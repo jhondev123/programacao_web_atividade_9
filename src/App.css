@@ -1,0 +1,81 @@
+.container {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 28px 24px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  font-size: 22px;
+  color: #1a1a2e;
+  margin-bottom: 20px;
+}
+
+.form-tarefa {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.form-tarefa input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #333;
+  outline: none;
+}
+
+.form-tarefa input:focus {
+  border-color: #4a6cf7;
+}
+
+.btn-adicionar {
+  padding: 10px 16px;
+  background: #4a6cf7;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn-adicionar:hover {
+  background: #3a5ce5;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f7f8fc;
+  border: 1px solid #e8eaf0;
+  border-radius: 6px;
+  padding: 10px 14px;
+  font-size: 14px;
+  color: #333;
+}
+
+.btn-remover {
+  padding: 5px 10px;
+  background: #ff4d4d;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  font-size: 12px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.btn-remover:hover {
+  background: #e03c3c;
+}
